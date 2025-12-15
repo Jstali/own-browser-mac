@@ -1,0 +1,3 @@
+/Users/stalin_j/Own_browser/my-browser/build/CMakeFiles/MyBrowser.dir
+/Users/stalin_j/Own_browser/my-browser/build/CMakeFiles/edit_cache.dir
+/Users/stalin_j/Own_browser/my-browser/build/CMakeFiles/rebuild_cache.dir
